@@ -1,3 +1,5 @@
+Claudio Grespan Ferreira - ADS1-2026
+
 # 🔢 Conversor Numérico em C++
 
 Projeto desenvolvido para a disciplina de **Arquitetura e Organização de Computadores** (ADS), aplicando os fundamentos de **Algoritmos e Lógica de Programação**.
