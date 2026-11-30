@@ -1,3 +1,5 @@
+// CLAUDIO GRESPAN FERREIRA - ADS1 - 2026
+
 #include <iostream>  // Habilita entrada (cin) e saída (cout)
 
 using namespace std;  // Evita ter que escrever std:: antes de comandos como cout e cin
